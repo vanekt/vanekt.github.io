@@ -16,9 +16,65 @@ export interface ExperienceEntry {
   skills: string[];
   en: ExperienceLocale;
   ru: ExperienceLocale;
+  es: ExperienceLocale;
 }
 
 export const experience: ExperienceEntry[] = [
+  {
+    company: "Independent projects & consulting",
+    skills: [
+      "TypeScript",
+      "React Native",
+      "Expo",
+      "React",
+      "Supabase",
+      "Astro",
+      "Cloudflare",
+      "PHP",
+      "Laravel",
+      "Claude Code",
+      "OpenSpec",
+    ],
+    en: {
+      role: "Senior Full Stack Engineer",
+      period: "Apr 2026 — Present",
+      location: "Remote",
+      context: "My own products and consulting work, built with an AI-agent workflow.",
+      bullets: [
+        "Built and released GabbyBird, a speech development app for children (Android and web, 3 languages) with a complex admin panel, Google Play subscriptions and AdMob ads",
+        "Built an Astro and Cloudflare static platform and a content pipeline on AI agents; it runs two live sites with 500+ pages",
+        "Published Mitramite Status, a browser extension that restores the DNI and passport status lookup on an Argentine government site, to the Chrome Web Store",
+        "Audited a production Laravel site: documented 29 issues, cut TTFB on a key page from 3.6s to 230ms and delivered a phased fix roadmap",
+        "Develop with Claude Code in a spec-driven way (OpenSpec)",
+      ],
+    },
+    ru: {
+      role: "Senior Full Stack Engineer",
+      period: "Апр 2026 — Настоящее время",
+      location: "Удалённо",
+      context: "Собственные продукты и консалтинг, разработка с помощью AI-агентов.",
+      bullets: [
+        "Разработал и выпустил GabbyBird: приложение для развития речи малышей (Android и веб, 3 языка) со сложной админкой, подпиской Google Play и рекламой AdMob",
+        "Построил статическую платформу на Astro и Cloudflare и конвейер подготовки контента на AI-агентах; на ней работают два живых сайта с 500+ страницами",
+        "Опубликовал в Chrome Web Store расширение Mitramite Status, которое возвращает проверку статуса DNI и паспортов на аргентинский государственный сайт",
+        "Провёл аудит продакшен-сайта на Laravel: описал 29 проблем, сократил TTFB ключевой страницы с 3,6 с до 230 мс и подготовил поэтапный план исправлений",
+        "Разрабатываю с Claude Code по принципу spec-driven development (OpenSpec)",
+      ],
+    },
+    es: {
+      role: "Senior Full Stack Engineer",
+      period: "Abr 2026 — Actualidad",
+      location: "Remoto",
+      context: "Productos propios y consultoría, con un flujo de trabajo basado en agentes de IA.",
+      bullets: [
+        "Desarrollé y publiqué GabbyBird, una app para el desarrollo del habla en niños (Android y web, 3 idiomas), con un panel de administración complejo, suscripciones de Google Play y anuncios de AdMob",
+        "Construí una plataforma estática con Astro y Cloudflare y una línea de producción de contenido con agentes de IA; sostiene dos sitios activos con más de 500 páginas",
+        "Publiqué en la Chrome Web Store Mitramite Status, una extensión que recupera la consulta del estado del DNI y del pasaporte en un sitio del gobierno argentino",
+        "Audité un sitio Laravel en producción: documenté 29 problemas, reduje el TTFB de una página clave de 3,6 s a 230 ms y entregué un plan de mejoras por fases",
+        "Desarrollo con Claude Code siguiendo spec-driven development (OpenSpec)",
+      ],
+    },
+  },
   {
     company: "Fornex Hosting",
     url: "https://fornex.com/",
@@ -60,6 +116,21 @@ export const experience: ExperienceEntry[] = [
         "Построил клиентский кэш: раньше каждый API-запрос отправлялся заново при открытии страницы, теперь большинство данных кешируется и обновляется только по событиям с сервера или действиям пользователя",
         "Перенёс сотни компонентов с полной поддержкой тёмной/светлой темы, 6 языков (i18n) и адаптивных брейкпоинтов",
         "Автоматизировал рутинные части миграции с помощью Claude Code и Cursor: перенос строк локализации из YAML в JSON с чистой структурой ключей и расширением покрытия с 2 до 6 языков, переписывание с Options API на Composition API, генерация boilerplate; часы ручной работы сводились к паре команд",
+      ],
+    },
+    es: {
+      role: "Senior Frontend Developer",
+      period: "Sep 2025 — Mar 2026",
+      location: "Remoto",
+      context:
+        "Área de clientes de un proveedor de hosting (VPS, servidores dedicados, VPN, S3, dominios). Combinaba páginas con plantillas de Django y componentes en Vue 2 (Options API); migración completa a Vue 3 Composition API en un repositorio frontend independiente.",
+      bullets: [
+        "Entregué funcionalidades en producción la primera semana en plena migración de Vue 2 a Vue 3, viniendo solo de React",
+        "Separé el frontend del monolito Django: migré los módulos principales a Composition API, Pinia y Headless UI, pasando de un código acoplado al backend a un repositorio frontend independiente",
+        "Reemplacé Highcharts por un componente de gráficos SVG propio (4 KB gzip frente a ~90 KB): zoom, varias series, gestos táctiles y tooltips",
+        "Creé una capa de caché en el cliente: antes cada llamada a la API se repetía en cada carga de página; ahora la mayoría de los datos se guarda en caché y solo se actualiza con eventos del servidor o acciones del usuario",
+        "Migré cientos de componentes con soporte completo de tema claro y oscuro, 6 idiomas y diseño adaptable",
+        "Automaticé la parte repetitiva de la migración con Claude Code y Cursor: paso de las traducciones de YAML a JSON con claves ordenadas, ampliando la cobertura de 2 a 6 idiomas, reescritura de Options API a Composition API y generación de código repetitivo; horas de trabajo manual quedaron en unos pocos comandos",
       ],
     },
   },
@@ -106,6 +177,20 @@ export const experience: ExperienceEntry[] = [
         "Выстроил UI/UX дизайн-систему с нуля совместно с 2 дизайнерами и продукт-менеджером: от атомов до компонентов, внедрённых по всей платформе",
       ],
     },
+    es: {
+      role: "Frontend Tech Lead",
+      period: "Mar 2021 — Mar 2025",
+      location: "Remoto",
+      context:
+        "Plataforma de fitness online con más de 130.000 usuarios. Fui el único desarrollador frontend durante los 4 años.",
+      bullets: [
+        "Construí desde cero la plataforma web y el panel de administración; entregué dos rediseños completos a medida que el producto evolucionaba",
+        "Creé una biblioteca de componentes reutilizables (~30 componentes, documentados en Storybook y empaquetados con Rollup) usada internamente y por socios externos",
+        "Migré la plataforma a SSR con Next.js: páginas que antes los buscadores no veían pasaron a indexarse por completo",
+        "Desarrollé por iniciativa propia más de 10 endpoints de API con Go y PostgreSQL, más allá de mi rol de frontend",
+        "Construí un sistema de diseño UI/UX desde cero junto a 2 diseñadores y un PM: de los átomos a los componentes, adoptado en toda la plataforma web",
+      ],
+    },
   },
   {
     company: "Citeck",
@@ -150,6 +235,20 @@ export const experience: ExperienceEntry[] = [
         "Руководил командой до 5 frontend-разработчиков, проводил технические интервью, внедрил юнит-тестирование и практику код-ревью в команде",
       ],
     },
+    es: {
+      role: "Lead Frontend Developer",
+      period: "Sep 2018 — Feb 2021",
+      location: "Remoto",
+      context:
+        "Plataforma BPM/ECM empresarial con hasta 600.000 usuarios por instalación. Clientes: Unilever, DHL, Raiffeisen Bank, JCB. Lideré un equipo de hasta 5 desarrolladores frontend.",
+      bullets: [
+        "Diseñé la arquitectura de la reescritura completa como SPA y el rediseño de la interfaz de Citeck ECOS: migré el stack de Apache FreeMarker, Knockout.js, ES5 y Gulp a React, ES6+ y Webpack; sumé paneles configurables con widgets, tablas con filtros y paginación y columnas dinámicas",
+        "Integré el motor BPM Flowable en ECOS, con una interfaz visual de arrastrar y soltar para que las empresas armen y gestionen sus flujos de trabajo",
+        "Construí un editor de procesos BPMN/CMMN sobre bpmn-js y cmmn-js, que reemplazó la configuración manual en XML por una herramienta visual",
+        "Construí un constructor de formularios sin código sobre formio.js (~12 componentes propios y ~22 extendidos) para crear formularios sin programar",
+        "Lideré un equipo de hasta 5 desarrolladores frontend, hice entrevistas técnicas e incorporé pruebas unitarias y revisión de código",
+      ],
+    },
   },
   {
     company: "irecommend.ru",
@@ -192,6 +291,19 @@ export const experience: ExperienceEntry[] = [
         "Создал protobuf-компиляторы для Go, PHP и JavaScript, компрессор шрифтов и генераторы кода на Go/TypeScript: докеризированные CLI-утилиты, которые свели многошаговый ручной boilerplate к одной команде",
       ],
     },
+    es: {
+      role: "Senior Software Developer",
+      period: "Sep 2016 — Ago 2018",
+      location: "Krasnodar",
+      context:
+        "Plataforma de reseñas con millones de visitas mensuales. Trabajo full stack en frontend, móvil y backend.",
+      bullets: [
+        "Desarrollé una SPA en React y entregué el rediseño completo de irecommend.ru (millones de visitas mensuales)",
+        "Construí una app móvil en React Native y la entregué a revisión interna en unos 3 meses",
+        "Desarrollé ~10 microservicios en Go, incluido un framework de composición de APIs; el arranque de un servicio nuevo pasó de días a horas",
+        "Escribí compiladores de protobuf para Go, PHP y JavaScript, un compresor de fuentes y generadores de código en Go y TypeScript: utilidades CLI en Docker que reemplazaron pasos manuales por un solo comando",
+      ],
+    },
   },
   {
     company: "Bonusway",
@@ -229,6 +341,18 @@ export const experience: ExperienceEntry[] = [
         "Разработал модули admin-панели: генерация отчётов, управление магазинами и партнёрскими интеграциями",
       ],
     },
+    es: {
+      role: "Software Developer",
+      period: "Dic 2014 — Sep 2016",
+      location: "Helsinki · Remoto",
+      context:
+        "Servicio de cashback para comercio electrónico líder en Europa. Trabajo remoto como contratista.",
+      bullets: [
+        "Creé una extensión para Chrome, Opera y Firefox que detectaba ofertas de cashback y descuentos en sitios asociados y mostraba un widget de activación en un clic; también entregué el rediseño completo de la plataforma principal",
+        "Automaticé integraciones con redes de afiliados (Admitad, Adtraction, Tradedoubler, Tradetracker) con ~20 procesos en segundo plano que trataban datos en distintos formatos",
+        "Desarrollé módulos del panel de administración para reportes, gestión de tiendas y redes de socios",
+      ],
+    },
   },
   {
     company: "ICT LLC",
@@ -264,6 +388,16 @@ export const experience: ExperienceEntry[] = [
       bullets: [
         "Разработал платформу для управляющих компаний: передача показаний счётчиков, обработка заявок, аварийные уведомления, трансляции с камер, онлайн-оплата ЖКУ, интеграция с системой ТСЖ",
         "Создал веб-сервис коммуникации для сайтов: живой чат, видеозвонки, звонки из браузера на телефон, обратный звонок; биллинг, платёжные шлюзы и серверная инфраструктура на SIP/Asterisk",
+      ],
+    },
+    es: {
+      role: "Software Developer",
+      period: "Ago 2011 — Dic 2014",
+      location: "Kemerovo",
+      context: "Empresa regional de IT. Único desarrollador de dos plataformas web independientes.",
+      bullets: [
+        "Entregué un portal de administración de viviendas (lectura de medidores, pedidos de mantenimiento, alertas de emergencia, cámaras en vivo y pago de servicios) integrado con las APIs de las administradoras",
+        "Construí un servicio de comunicación en tiempo real (chat, videollamadas, llamadas del navegador al teléfono y devolución de llamadas) con facturación propia, pasarelas de pago e infraestructura de servidores SIP/Asterisk",
       ],
     },
   },

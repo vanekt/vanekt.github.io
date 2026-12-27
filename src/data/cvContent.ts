@@ -15,7 +15,7 @@ export interface CvExperienceItem {
 // ─── EN ──────────────────────────────────────────────────────────────────────
 
 export const cvSummaryEn =
-  "Senior Full Stack Engineer with 15 years at startups and enterprise companies. Deep expertise in React, Vue, and TypeScript; backend experience in Node.js, Go, and PHP, plus mobile apps in React Native. Built web and mobile products end to end, from API to production frontend; led a frontend team of up to 5 engineers. Open to remote, UTC-3 (Buenos Aires).";
+  "For 15 years I've been building products for startups and enterprise companies. I've built web and mobile products from scratch, set up development processes and led a team of 5 engineers. I've worked in production with React, React Native, Vue, TypeScript, Node.js, Go, PHP and more. I use AI agents in development every day (Claude Code, spec-driven development). Open to remote, UTC-3 (Buenos Aires).";
 
 export const cvSkillsEn = [
   {
@@ -28,6 +28,7 @@ export const cvSkillsEn = [
       "Next.js",
       "Astro",
       "React Native",
+      "Expo",
       "Tailwind CSS",
       "CSS Modules",
       "Styled Components",
@@ -35,7 +36,17 @@ export const cvSkillsEn = [
   },
   {
     name: "Backend",
-    items: ["Node.js", "Express.js", "Go", "PHP", "PostgreSQL", "Redis", "Supabase"],
+    items: [
+      "Node.js",
+      "Express.js",
+      "Go",
+      "PHP",
+      "Laravel",
+      "PostgreSQL",
+      "Redis",
+      "Supabase",
+      "Drizzle",
+    ],
   },
   {
     name: "Infra & DevOps",
@@ -61,10 +72,37 @@ export const cvSkillsEn = [
     ],
   },
   { name: "Tools", items: ["Vite", "Webpack", "Jest", "Playwright", "Git", "Chrome DevTools"] },
-  { name: "AI", items: ["Claude Code", "Codex", "Cursor", "AI-Driven Development"] },
+  {
+    name: "AI",
+    items: ["Claude Code", "OpenSpec", "Codex", "Cursor", "AI-Driven Development", "AI Agents"],
+  },
 ];
 
 export const cvExperienceEn: CvExperienceItem[] = [
+  {
+    company: "Independent projects & consulting",
+    role: "Senior Full Stack Engineer",
+    period: "Apr 2026 — Present",
+    location: "Remote",
+    context: "My own products from idea to release, built with Claude Code in a spec-driven way.",
+    bullets: [
+      "Built and released GabbyBird, a speech development app for children (Android and web, 3 languages) with a complex admin panel, Google Play subscriptions and AdMob ads",
+      "Built an Astro and Cloudflare static platform and a content pipeline on AI agents; it runs two live sites with 500+ pages",
+      "Built Mitramite Status, an extension that brings the missing DNI and passport status lookup back to the RENAPER website; published it in the Chrome Web Store",
+      "Audited a production Laravel site: documented 29 issues and cut TTFB on a key page from 3.6s to 230ms",
+    ],
+    skills: [
+      "TypeScript",
+      "React Native",
+      "React",
+      "Supabase",
+      "Astro",
+      "Cloudflare",
+      "Laravel",
+      "Claude Code",
+      "OpenSpec",
+    ],
+  },
   {
     company: "Fornex Hosting",
     url: "https://fornex.com/",
@@ -238,7 +276,7 @@ export const cvExperienceEn: CvExperienceItem[] = [
 // ─── RU ──────────────────────────────────────────────────────────────────────
 
 export const cvSummaryRu =
-  "Senior Full Stack Engineer, 15 лет production-опыта в стартапах и enterprise-компаниях. Глубокая экспертиза в React, Vue и TypeScript; большой опыт разработки бэкенда на Node.js, Go и PHP, а также мобильных приложений на React Native. Строил веб- и мобильные продукты от идеи до релиза, от API до продакшен-интерфейса; руководил frontend-командой до 5 инженеров. Открыт к удалённой работе, UTC-3 (Буэнос-Айрес).";
+  "15 лет делаю продукты для стартапов и enterprise-компаний. Строил веб и мобильные продукты с нуля, выстраивал процессы разработки и руководил командой из 5 инженеров. В продакшене работал с React, React Native, Vue, TypeScript, Node.js, Go, PHP и многим другим. Ежедневно использую AI-агентов в разработке (Claude Code, spec-driven development). Открыт к удалённой работе, UTC-3 (Буэнос-Айрес).";
 
 export const cvSkillsRu = [
   {
@@ -251,6 +289,7 @@ export const cvSkillsRu = [
       "Next.js",
       "Astro",
       "React Native",
+      "Expo",
       "Tailwind CSS",
       "CSS Modules",
       "Styled Components",
@@ -258,7 +297,17 @@ export const cvSkillsRu = [
   },
   {
     name: "Backend",
-    items: ["Node.js", "Express.js", "Go", "PHP", "PostgreSQL", "Redis", "Supabase"],
+    items: [
+      "Node.js",
+      "Express.js",
+      "Go",
+      "PHP",
+      "Laravel",
+      "PostgreSQL",
+      "Redis",
+      "Supabase",
+      "Drizzle",
+    ],
   },
   {
     name: "Infra & DevOps",
@@ -287,10 +336,38 @@ export const cvSkillsRu = [
     name: "Инструменты",
     items: ["Vite", "Webpack", "Jest", "Playwright", "Git", "Chrome DevTools"],
   },
-  { name: "AI", items: ["Claude Code", "Codex", "Cursor", "AI-Driven Development"] },
+  {
+    name: "AI",
+    items: ["Claude Code", "OpenSpec", "Codex", "Cursor", "AI-Driven Development", "AI Agents"],
+  },
 ];
 
 export const cvExperienceRu: CvExperienceItem[] = [
+  {
+    company: "Independent projects & consulting",
+    role: "Senior Full Stack Engineer",
+    period: "Апр 2026 — Настоящее время",
+    location: "Удалённо",
+    context:
+      "Собственные продукты от идеи до релиза, разработка с Claude Code по принципу spec-driven development.",
+    bullets: [
+      "Разработал и выпустил GabbyBird: приложение для развития речи малышей (Android и веб, 3 языка) со сложной админкой, подпиской Google Play и рекламой AdMob",
+      "Построил статическую платформу на Astro и Cloudflare и конвейер контента на AI-агентах; на ней работают два живых сайта с 500+ страницами",
+      "Сделал расширение Mitramite Status, которое возвращает на сайт RENAPER пропавшую проверку статуса DNI и паспортов; опубликовал в Chrome Web Store",
+      "Провёл аудит продакшен-сайта на Laravel: описал 29 проблем и сократил TTFB ключевой страницы с 3,6 с до 230 мс",
+    ],
+    skills: [
+      "TypeScript",
+      "React Native",
+      "React",
+      "Supabase",
+      "Astro",
+      "Cloudflare",
+      "Laravel",
+      "Claude Code",
+      "OpenSpec",
+    ],
+  },
   {
     company: "Fornex Hosting",
     url: "https://fornex.com/",
@@ -470,7 +547,16 @@ export const cvSummaryEs =
 export const cvSkillsEs = [
   {
     name: "Frontend",
-    items: ["TypeScript", "JavaScript", "React", "Vue 3", "Next.js", "Astro", "React Native"],
+    items: [
+      "TypeScript",
+      "JavaScript",
+      "React",
+      "Vue 3",
+      "Next.js",
+      "Astro",
+      "React Native",
+      "Expo",
+    ],
   },
   {
     name: "CSS & UI",
@@ -479,7 +565,17 @@ export const cvSkillsEs = [
   { name: "State & Data", items: ["Zustand", "Pinia", "TanStack Query", "Redux", "Thunk", "Saga"] },
   {
     name: "Backend",
-    items: ["Node.js", "Express.js", "Go", "PHP", "PostgreSQL", "Redis", "Supabase"],
+    items: [
+      "Node.js",
+      "Express.js",
+      "Go",
+      "PHP",
+      "Laravel",
+      "PostgreSQL",
+      "Redis",
+      "Supabase",
+      "Drizzle",
+    ],
   },
   {
     name: "Prácticas",
@@ -509,7 +605,10 @@ export const cvSkillsEs = [
       "WebSocket",
     ],
   },
-  { name: "AI", items: ["Claude Code", "Codex", "Cursor", "AI-Driven Development"] },
+  {
+    name: "AI",
+    items: ["Claude Code", "OpenSpec", "Codex", "Cursor", "AI-Driven Development", "AI Agents"],
+  },
 ];
 
 export const cvExperienceEs = cvExperienceEn;
@@ -521,9 +620,9 @@ export const cvEducationEn =
 export const cvEducationRu =
   "Кемеровский государственный университет, Специалист, Прикладная математика и информатика · 2006–2011";
 
-export const cvLanguagesEn = "Russian - native · English - B1 · Spanish - A1";
-export const cvLanguagesRu = "Русский - родной · Английский - B1 · Испанский - A1";
+export const cvLanguagesEn = "Russian - native · English - B2 · Spanish - A2";
+export const cvLanguagesRu = "Русский - родной · Английский - B2 · Испанский - A2";
 
 export const cvEducationEs =
   "Universidad Estatal de Kémerovo, Especialista, Matemáticas Aplicadas e Informática · 2006–2011";
-export const cvLanguagesEs = "Ruso - nativo · Inglés - B1 · Español - A1";
+export const cvLanguagesEs = "Ruso - nativo · Inglés - B2 · Español - A2";

@@ -4,7 +4,7 @@ const localeMap: Record<string, { homeUrl: string; cvPdfPath: string; cvPdfSuffi
   en: { homeUrl: "/", cvPdfPath: "/cv.pdf", cvPdfSuffix: "EN" },
 };
 
-const BASE_PDF_NAME = "Ivan Tkachenko - Senior Frontend & Full Stack Engineer";
+const BASE_PDF_NAME = "Ivan Tkachenko - Senior Full Stack Engineer";
 
 export function getLocaleUrls(lang: string) {
   const locale = localeMap[lang] ?? localeMap.en;

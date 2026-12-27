@@ -17,9 +17,9 @@ const skillGroupNames: Record<string, string> = {
 export const ru: Translations = {
   lang: "ru",
   meta: {
-    title: "Иван Ткаченко - Senior Frontend & Full Stack разработчик",
+    title: "Иван Ткаченко - Senior Full Stack разработчик",
     description:
-      "Senior Frontend & Full Stack разработчик с 15 годами опыта. React, Vue, TypeScript, Node.js, Go. Открыт к удалённой работе.",
+      "Senior Full Stack разработчик с 15 годами опыта. React, Vue, TypeScript, Node.js, Go. Открыт к удалённой работе.",
   },
   nav: {
     about: "Обо мне",
@@ -37,25 +37,18 @@ export const ru: Translations = {
   },
   sidebar: {
     name: "Иван Ткаченко",
-    title: "Senior Frontend / Full Stack разработчик",
+    title: "Senior Full Stack разработчик",
     location: "Буэнос-Айрес, Аргентина",
     timezone: "UTC−3",
-    bio: [
-      "React, Vue, TypeScript",
-      "Node.js, Go, PHP",
-      "Легаси → Современный стек",
-      "Производительность",
-      "Стартап → Энтерпрайз",
-      "15 лет опыта",
-    ],
+    bio: ["Web", "Mobile", "Backend", "AI-first", "15 лет опыта"],
     available: "Открыт к удалённой работе",
   },
   about: {
     title: "Обо мне",
     paragraphs: [
-      "Senior Full Stack Engineer, 15 лет production-опыта в стартапах и enterprise-компаниях. Глубокая экспертиза в React, Vue и TypeScript; большой опыт в Node.js, Go, PHP и React Native. Строил веб-приложения и мобильные продукты с нуля; руководил frontend-командой до 5 инженеров.",
-      "Специализируюсь на модернизации legacy-систем, снижении технического долга и построении масштабируемой frontend-архитектуры. Провожу крупные миграции: перевод кодовой базы с легаси-стека на современный React или Vue.",
-      "Работаю по всей ширине frontend-стека: веб-приложения, дизайн-системы, расширения для браузеров, мобильные приложения (React Native); при необходимости беру на себя бэкенд.",
+      "15 лет делаю продукты для стартапов и enterprise-компаний. Строил веб и мобильные приложения с нуля, переводил крупные проекты с легаси на современный стек. Выстраивал процессы разработки, проводил код-ревью, отвечал за релизы и руководил командой из 5 инженеров.",
+      "Мой опыт охватывает весь стек разработки: веб и мобильные приложения, расширения для браузеров и дизайн-системы, API, базы данных и интеграции со сторонними сервисами.",
+      "В продакшене работал с React, React Native, Vue, TypeScript, Node.js, Go, PHP и многим другим. Активно использую AI в разработке: работаю с Claude Code по принципу spec-driven development (предпочитаю OpenSpec).",
     ],
   },
   experience: {

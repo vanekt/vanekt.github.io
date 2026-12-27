@@ -13,7 +13,7 @@ Deployed via GitHub Pages: `vanekt.github.io` → `https://vanekt.github.io`
 
 ## About the owner
 
-Senior Frontend / Full Stack Engineer, 15 years of experience. Stack: React, Vue 3, TypeScript, Next.js, Node.js, Go. Open to remote work. Full profile in `src/data/experience.ts`.
+Senior Full Stack Engineer, 15 years of experience. Stack: React, Vue 3, TypeScript, Next.js, Node.js, Go. Open to remote work. Full profile in `src/data/experience.ts`.
 
 Contacts:
 

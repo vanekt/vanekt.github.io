@@ -17,9 +17,9 @@ const skillGroupNames: Record<string, string> = {
 export const en: Translations = {
   lang: "en",
   meta: {
-    title: "Ivan Tkachenko - Senior Frontend & Full Stack Engineer",
+    title: "Ivan Tkachenko - Senior Full Stack Engineer",
     description:
-      "Senior Frontend & Full Stack Engineer with 15 years building products teams actually ship. React, Vue, TypeScript, Node.js, Go. Open to remote.",
+      "Senior Full Stack Engineer with 15 years building products teams actually ship. React, Vue, TypeScript, Node.js, Go. Open to remote.",
   },
   nav: {
     about: "About",
@@ -37,26 +37,18 @@ export const en: Translations = {
   },
   sidebar: {
     name: "Ivan Tkachenko",
-    title: "Senior Frontend / Full Stack Engineer",
+    title: "Senior Full Stack Engineer",
     location: "Buenos Aires, Argentina",
     timezone: "UTC−3",
-    bio: [
-      "React, Vue, TypeScript",
-      "Node.js, Go, PHP",
-      "Legacy → Modern",
-      "Performance",
-      "Startup → Enterprise",
-      "15 YOE",
-    ],
+    bio: ["Web", "Mobile", "Backend", "AI-first", "15 YoE"],
     available: "Open to remote",
   },
   about: {
     title: "About",
     paragraphs: [
-      "Senior Full Stack Engineer with 15 years at startups and enterprise companies. Deep expertise in React, Vue, and TypeScript; strong experience in Node.js, Go, PHP, and React Native. Built web applications and mobile products end-to-end; led a frontend team of up to 5 engineers.",
-      "I help companies modernize legacy systems, reduce technical debt, and build scalable frontend architectures while improving performance.",
-      "Proven track record of managing large-scale projects from concept to implementation. Expertise in migrating complex projects from legacy stacks to modern technologies.",
-      "Capable of implementing everything related to frontend: web applications of any complexity, libraries, widgets, browser extensions, cross-platform mobile apps. Also have extensive experience in backend development & server configuration.",
+      "For 15 years I've been building products for startups and enterprise companies. I've built web and mobile apps from scratch and moved large projects from legacy to a modern stack. I set up development processes, reviewed code, owned releases and led a team of 5 engineers.",
+      "My experience covers the whole development stack: web and mobile apps, browser extensions and design systems, APIs, databases and third-party integrations.",
+      "I've worked in production with React, React Native, Vue, TypeScript, Node.js, Go, PHP and more. I actively use AI in development, working with Claude Code in a spec-driven way (I prefer OpenSpec).",
     ],
   },
   experience: {

@@ -17,9 +17,9 @@ const skillGroupNames: Record<string, string> = {
 export const es: Translations = {
   lang: "es",
   meta: {
-    title: "Ivan Tkachenko - Desarrollador Senior Frontend & Full Stack",
+    title: "Ivan Tkachenko - Desarrollador Senior Full Stack",
     description:
-      "Desarrollador Senior Frontend & Full Stack con 15 años de experiencia. React, Vue, TypeScript, Node.js, Go. Disponible para trabajo remoto.",
+      "Desarrollador Senior Full Stack con 15 años de experiencia. React, Vue, TypeScript, Node.js, Go. Disponible para trabajo remoto.",
   },
   nav: {
     about: "Sobre mí",
@@ -37,25 +37,18 @@ export const es: Translations = {
   },
   sidebar: {
     name: "Ivan Tkachenko",
-    title: "Senior Frontend / Full Stack Developer",
+    title: "Senior Full Stack Developer",
     location: "Buenos Aires, Argentina",
     timezone: "UTC−3",
-    bio: [
-      "React, Vue, TypeScript",
-      "Node.js, Go, PHP",
-      "Legacy → Moderno",
-      "Rendimiento",
-      "Startup → Enterprise",
-      "15 años de experiencia",
-    ],
+    bio: ["Web", "Mobile", "Backend", "AI-first", "15 años"],
     available: "Disponible para trabajo remoto",
   },
   about: {
     title: "Sobre mí",
     paragraphs: [
-      "Senior Full Stack Engineer con 15 años en startups y empresas enterprise. Expertise profundo en React, Vue y TypeScript; amplia experiencia en Node.js, Go, PHP y React Native. Desarrollé aplicaciones web y productos móviles de principio a fin; lideré un equipo frontend de hasta 5 ingenieros.",
-      "Me especializo en modernizar sistemas legacy, reducir la deuda técnica y construir arquitecturas frontend escalables. Realizo migraciones a gran escala: de stacks obsoletos a React o Vue moderno.",
-      "Trabajo en todo el espectro frontend: aplicaciones web, sistemas de diseño, extensiones de navegador, apps móviles (React Native); cuando es necesario, también me hago cargo del backend.",
+      "Llevo 15 años creando productos para startups y grandes empresas. Desarrollé aplicaciones web y móviles desde cero y migré proyectos grandes de sistemas legacy a un stack moderno. Armé procesos de desarrollo, hice code review, me ocupé de los releases y lideré un equipo de 5 ingenieros.",
+      "Mi experiencia abarca todo el stack de desarrollo: apps web y móviles, extensiones de navegador y sistemas de diseño, APIs, bases de datos e integraciones con servicios externos.",
+      "Trabajé en producción con React, React Native, Vue, TypeScript, Node.js, Go, PHP y más. Uso activamente la IA en el desarrollo: trabajo con Claude Code siguiendo spec-driven development (prefiero OpenSpec).",
     ],
   },
   experience: {
@@ -64,8 +57,8 @@ export const es: Translations = {
     items: experience.map((e) => ({
       company: e.company,
       skills: e.skills,
-      ...e.en,
-      url: e.en.url ?? e.url,
+      ...e.es,
+      url: e.es.url ?? e.url,
     })),
   },
   projects: {
@@ -76,7 +69,7 @@ export const es: Translations = {
       stack: p.stack,
       github: p.github,
       demo: p.demo,
-      ...p.en,
+      ...p.es,
     })),
   },
   skills: {
